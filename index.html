@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trường Minh</title>
+  <style>
+    body{
+      margin:0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+      background: linear-gradient(180deg,#0f1226,#14184a);
+      color:#eef1ff; min-height:100vh; display:flex; justify-content:center; align-items:center;
+    }
+    .card{
+      width:min(92vw,420px); background:rgba(255,255,255,.08); border-radius:20px;
+      padding:20px; box-shadow:0 20px 50px rgba(0,0,0,.35);
+      position:relative; overflow:hidden;
+    }
+    .glow{position:absolute; inset:-40% -20% auto -20%; height:200px; background:radial-gradient(circle,rgba(139,211,255,.5),transparent 70%)}
+    h1{margin:6px 0 4px; font-size:24px}
+    .tag{display:inline-block; margin-right:6px; margin-top:6px; padding:6px 10px; border-radius:999px; font-size:12px;
+      border:1px solid rgba(255,255,255,.25)}
+    p{line-height:1.55; opacity:.95}
+    .icons{font-size:22px; margin:10px 0}
+    footer{font-size:12px; opacity:.7; text-align:center; margin-top:10px}
+
+    /* chess animation */
+    .chess{position:fixed; bottom:14px; right:14px; font-size:28px; animation: move 3.2s ease-in-out infinite}
+    @keyframes move{0%,100%{transform:translate(0,0)}50%{transform:translate(-40vw,-8px)}}
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="glow"></div>
+    <h1>Trường Minh ♟️</h1>
+    <p>Một người <b>hòa đồng</b>, dễ nói chuyện và luôn tạo cảm giác thoải mái cho mọi người xung quanh.</p>
+
+    <div class="icons">➕ ➗ ♟️</div>
+
+    <p>📘 <b>Thích Toán lớp 8</b> – đặc biệt là các bài suy luận, chứng minh. Giải được bài khó là thấy vui liền.</p>
+    <p>♟️ <b>Thích chơi cờ</b> – bình tĩnh, suy nghĩ từng nước đi, đúng kiểu chơi chậm mà chắc.</p>
+
+    <div>
+      <span class="tag">Hòa đồng</span>
+      <span class="tag">Toán 8</span>
+      <span class="tag">Cờ vua</span>
+    </div>
+
+    <footer>Một trang nhỏ, đơn giản nhưng đúng chất ✨</footer>
+  </div>
+
+  <div class="chess">♟️</div>
+</body>
+</html>
